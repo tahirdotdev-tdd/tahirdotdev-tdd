@@ -12,7 +12,7 @@
 
 **I build things to understand them.**
 
-[Portfolio](https://tahirhassan.me) · [LinkedIn](https://linkedin.com/in/tahirdotdev) · [Instagram](https://instagram.com/tahirhassan_hafiz) · [Email](mailto:chatwithme2344@gmail.com)
+[Portfolio](https://tahirhassan.me) · [LinkedIn](https://linkedin.com/in/tahirhassan-hafiz) · [Instagram](https://instagram.com/tahirhassan_hafiz) · [Email](mailto:chatwithme2344@gmail.com)
 
 </div>
 
